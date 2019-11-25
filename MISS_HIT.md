@@ -1,1 +1,0 @@
-This wiki contains manuals for all the tools in MISS_HIT.
